@@ -2,8 +2,8 @@
 
 Aplicación web que consulta el precio actual de **Bitcoin, Ethereum y Solana** en dólares (USD) mediante la API pública de [CoinGecko](https://www.coingecko.com/en/api). Permite filtrar por nombre o símbolo, ver el detalle de cada criptomoneda y marcar favoritas, que se conservan al recargar la página.
 
-- **Aplicación publicada:** https://COMPLETAR-URL-DE-VERCEL.vercel.app  <!-- ⚠ reemplazar tras el despliegue -->
-- **Repositorio:** https://github.com/COMPLETAR-USUARIO/COMPLETAR-REPOSITORIO  <!-- ⚠ reemplazar -->
+- **Aplicación publicada:** https://pulso-abierto-orpin.vercel.app
+- **Repositorio:** https://github.com/mary21-dev/pulso-abierto
 
 ## Tecnologías principales
 
@@ -68,8 +68,8 @@ Además, para publicar se ajustaron `lang="es"` y el `<title>` de `index.html` (
 | Análisis estático | `npm run lint` → 0 errores (2 advertencias de `set-state-in-effect` en `useMonedas.ts`, ya existentes) |
 | Build generado correctamente | `npm run build` → sin errores (207 módulos transformados) |
 | Preview comprobado | `npm run preview`: carga, consulta, detalle, favoritos, recarga, formulario, vista móvil y escritorio, sin errores en consola |
-| Despliegue realizado | ⚠ **Pendiente de completar** tras publicar en Vercel (URL y fecha) |
-| Fecha de verificación | Pruebas, build y preview: 3 de diciembre de 2026 · Despliegue: ⚠ completar |
+| Despliegue realizado | Producción en Vercel (https://pulso-abierto-orpin.vercel.app), verificada: carga, consulta real a la API, detalle, recarga directa de `/criptomonedas/solana`, favoritos persistentes y sin errores en consola |
+| Fecha de verificación | Pruebas, build y preview: 3 de diciembre de 2026 · Despliegue: 3 de diciembre de 2026 |
 
 ---
 
