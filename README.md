@@ -74,3 +74,11 @@ Además, para publicar se ajustaron `lang="es"` y el `<title>` de `index.html` (
 ---
 
 Marysabel Guzmán · Programación Web · Actividad 4
+
+## Dificultades en el despliegue
+
+La parte que más trabajo me costó fue conectar GitHub con Vercel. Mi cuenta de Vercel estaba asociada a un usuario de GitHub distinto al que contenía el repositorio, por lo que Vercel no podía acceder al código (error `repo_no_access`). Además tuve problemas de autenticación al subir el repositorio desde la terminal de Windows (credenciales guardadas de otra cuenta y errores 403).
+
+Para resolverlo, subí el código a GitHub (https://github.com/mary21-dev/pulso-abierto) y publiqué la aplicación en Vercel mediante su CLI. El resultado es una aplicación en producción (https://pulso-abierto-orpin.vercel.app), verificada con una consulta real a la API, navegación al detalle y recarga directa de rutas.
+
+Aprendí que la cuenta de GitHub conectada a Vercel debe coincidir con la dueña del repositorio, y que `vercel.json` con una regla de reescritura es necesario para que las rutas de una SPA funcionen al recargar.
